@@ -15,7 +15,7 @@
 | `exportQuests()` / `importQuests(file?)` | GM: the export dialog / import from a `File` (asks for one when left out). |
 | `deleteAllQuests()` | GM: the *Delete all quests* confirmation; deletes every quest when confirmed. Returns how many were deleted. |
 | `convertCategoryTags()` | GM: turns *Main quest* / *Side quest* / *Chapter …* tags into the quest type and chapter (see [Main quest / Side quest](Quests#main-quest--side-quest-and-chapter)), without asking. Returns how many quests were changed. |
-| `importAdventureQuests(adventure, {notify})` | GM: adds the quests, rewards and notes stored in an Adventure (document or UUID) to the log, skipping ones already there. Returns the quest counts `{added, skipped, hidden}`, or `null` when the adventure has no quest log. `notify: false` shows no notifications. |
+| `importAdventureQuests(adventure, {notify, quests, rewards, partyNotes})` | GM: adds the quests, rewards and notes stored in an Adventure (document or UUID) to the log, skipping ones already there. `quests`, `rewards` or `partyNotes` `false` leaves that kind out (all default to `true`). Returns the counts `{added, skipped, hidden, rewards, partyNotes}` (`added`, `skipped`, `hidden` count quests; `rewards`, `partyNotes` the ones added), or `null` when the adventure has no quest log or all three are `false`. `notify: false` shows no notifications. |
 | `storeInAdventure(adventure, {includeHidden})` | GM: stores the world's quest log (quests, rewards and notes) in an Adventure (its compendium must be unlocked), so the adventure brings them along. `includeHidden: false` leaves out hidden quests, rewards, notes and hidden parts. Returns how many quests were stored. |
 | `setPartHidden(id, kind, partId, hidden)` / `setFieldHidden(id, field, hidden)` | GM: hides or reveals one stage, objective, note/clue, image, place, item needed or related NPC (`kind`: `stages`, `objectives`, `notes`, `gallery`, `locations`, `items`, `npcs`) / one field (`questType`, `chapter`, `giver`, `acquiredAt`, `reward`, `description`, `tags`, or `location` for every place at once). |
 
@@ -23,9 +23,9 @@
 
 | Function | |
 |---|---|
-| `openRewards()` / `openReward(id)` / `newReward(prefill)` | Opens the Quest Rewards view / a reward's window / the new-reward form (`prefill`: `name`, `description`, `img`, `maxUses` (0 = no limit), `usesLeft`, `questId`, `links` (`[{type, name, uuid}]`, `type`: `place`, `npc`, `faction`, `other`), `hidden`). |
+| `openRewards()` / `openReward(id)` / `newReward(prefill)` | Opens the Quest Rewards view / a reward's window / the new-reward form (`prefill`: `name`, `description`, `img`, `maxUses` (0 = no limit), `perCharacter` (uses per character for a ["one each"](Quest-Rewards#one-each) reward; the total follows the party size), `usesLeft`, `questId`, `links` (`[{type, name, uuid}]`, `type`: `place`, `npc`, `faction`, `other`), `hidden`). |
 | `addAsReward({text, images, source, title})` | Opens the new-reward form filled in from a piece of text. |
-| `rewards()` / `getReward(id)` | Quest rewards the current user can see (`status` `active` or `claimed`, `maxUses`, `usesLeft`, `unlimited`, `log` of uses, `links`, `questId`). |
+| `rewards()` / `getReward(id)` | Quest rewards the current user can see (`status` `active` or `claimed`, `maxUses` (for a "one each" reward: `perCharacter` × the party size now), `perCharacter`, `usesLeft`, `unlimited`, `log` of uses, `links`, `questId`). |
 | `createReward(data, {hidden})` / `updateReward(id, data)` / `deleteReward(id)` | Creates (returns the id), changes or deletes a reward (`data` as `prefill` above). |
 | `useReward(id)`, `undoRewardUse(id)`, `refillReward(id)`, `setRewardClaimed(id, claimed)`, `setRewardHidden(id, hidden)` | Uses a reward once (the last use moves it to claimed; rewards with no limit have no uses to count), takes back the last use, fills it again, claims or restores it, hides or reveals it (GM). |
 | `offerQuestRewards(questId)` | GM: asks whether to add a completed quest's reward to the Quest Rewards (what happens when a quest is completed). Does nothing unless the quest is completed and has something in its *Reward* field. |
