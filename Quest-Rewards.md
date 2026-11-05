@@ -16,6 +16,10 @@ A reward has a **name**, an **image**, a **description**, the **quest it came fr
 
 The reward window lists who used it and when. Two players using a reward at the same moment both count.
 
+### One each
+
+**Per character** (the checkbox under the number of uses) gives a reward "one each" (a potion each, a pinch of ash each): the number becomes the uses per character, and the total follows the size of the party. The form shows the total now (*2 × 4 = 8 uses now*) and the reward shows *(2 per character)* next to its uses. When the party grows or shrinks, the total changes with it; uses already spent still count. How the party is counted is set with *Party size for "one each" rewards* in [Settings](Settings).
+
 ## The list
 
 The list has *Active*, *Claimed* and *All* filters, a search (names, descriptions, links and the quest), and can be grouped by *Quest*, *Place*, *NPC*, *Faction* or *Other link* (a reward with several places shows under each).
