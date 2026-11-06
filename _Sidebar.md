@@ -25,5 +25,6 @@
 - [Adventures That Bring Quests](Adventures-That-Bring-Quests)
 
 **Help**
+- [Debug Recorder integration](Debug-Recorder-integration)
 - [Troubleshooting](Troubleshooting)
 - [Report a bug](https://github.com/dxcufgb/FoundryVTT-quest-log/issues)
