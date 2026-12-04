@@ -19,4 +19,6 @@ This integration is optional. When Dxcufgb's Debug Recorder is installed and the
 
 All counts are what this client can see.
 
-**Breadcrumbs:** `module.ready`, `app.render`, `capture.open`, `capture.add`, `capture.notReady`, `quest.status`, `reward.use`, `store.update`, `image.upload`, `socket.relay.send`, `socket.relay.receive`, `socket.relay.timeout`, `transfer.import`, `adventure.import`, `migration.consolidateStores`, `migration.categoryTags`, `error.caught`
+**Breadcrumbs:** `module.ready`, `app.render`, `capture.open`, `capture.add`, `capture.notReady`, `quest.status`, `reward.use`, `store.update`, `image.upload`, `socket.relay.send`, `socket.relay.receive`, `socket.relay.timeout`, `transfer.import`, `adventure.import`, `migration.consolidateStores`, `migration.categoryTags`, `sheet.renderFailed`, `error.caught`
+
+`sheet.renderFailed` is left when a quest window fails to render. It says which form it was (create, edit or view), whether a GM rendered it, and what the template's top level parsed into: how many elements, each one's tag and first class (only this module's own markup), and the length of the HTML. It also counts as the error code `sheet.render`.
