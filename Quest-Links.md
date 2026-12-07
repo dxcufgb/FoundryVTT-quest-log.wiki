@@ -15,6 +15,6 @@ One stage, objective, note or clue can be linked the same way: `@Quest[<quest id
 
 ## NPCs
 
-With [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, `@NPC[<npc id>]{Name}` links an NPC; see [Objectives, Stages and Items](Objectives-Stages-and-Items#npcs-in-objectives-and-stages).
+With [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, `@NPC[<npc id>]{Name}` links an NPC; see [Objectives, Stages and Items](Objectives-Stages-and-Items#npcs-in-objectives-stages-notes-and-clues).
 
 All link formats are listed on the [API](API#from-another-module) page.
