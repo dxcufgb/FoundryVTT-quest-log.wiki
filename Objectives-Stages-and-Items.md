@@ -18,13 +18,13 @@ Stages are a natural thing to prepare hidden: a hidden stage hides its objective
 
 **Related NPCs**: the people the quest involves. Type a name under *Related NPCs* in the quest window and press Enter (names from Familiar Faces & Places are suggested), or drop an actor or token on the section. An NPC opens their Familiar Faces & Places page (or the actor). Players and the GM can both add NPCs; the GM can hide single NPCs from players.
 
-## NPCs in objectives and stages
+## NPCs in objectives, stages, notes and clues
 
-**NPCs in objectives and stages**: with [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, type `@` and the start of a name while writing an objective or a stage, and pick the NPC from the list (arrow keys and Enter, or click). It becomes a link, `@NPC[<npc id>]{Name}`, that opens the NPC's page for everyone who knows them there (others see just the name).
+**NPCs in objectives, stages, notes and clues**: with [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, type `@` and the start of a name while writing an objective, a stage, or a note or clue on a quest (a party [note](Notes) has the same list), and pick the NPC from the list (arrow keys and Enter, or click). It becomes a link, `@NPC[<npc id>]{Name}`, that opens the NPC's page for everyone who knows them there (others see just the name).
 
-When an objective or stage is added or changed, the NPCs it newly links, and the NPCs the whole party knows whose name it mentions, are added to *Related NPCs* (marked with a small wand).
+When an objective, stage, note or clue is added or changed, the NPCs it newly links, and the NPCs the whole party knows whose name it mentions, are added to *Related NPCs* (marked with a small wand).
 
-- NPCs from a hidden objective or stage are added hidden, and so are the GM's links to NPCs the party doesn't know yet.
+- NPCs from a hidden objective, stage, note or clue are added hidden, and so are the GM's links to NPCs the party doesn't know yet.
 - A player's link to an NPC only some players know isn't added, so the rest of the party doesn't learn of them.
-- Revealing the objective or stage reveals the NPCs it brought in that the party knows, unless the GM has hidden an NPC with its own eye button.
+- Revealing the objective, stage, note or clue reveals the NPCs it brought in that the party knows, unless the GM has hidden an NPC with its own eye button.
 - Removing an NPC from the list doesn't bring them back until a text mentions them anew.
