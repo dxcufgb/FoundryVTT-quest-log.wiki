@@ -30,4 +30,4 @@ The quest window lists the party's notes about the quest, with an *Add Note* but
 
 **Hidden notes (GM)**: a note can be hidden from players and revealed later, e.g. a handout prepared before the session. A note about a hidden quest stays hidden until the quest is revealed.
 
-With [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, a note's places, NPCs and factions open their page there.
+With [Familiar Faces & Places](Works-with-Familiar-Faces-and-Places) active, a note's places, NPCs and factions open their page there, and typing `@` and the start of a name in the note's text offers the NPCs you know, to link them (see [NPCs in objectives, stages, notes and clues](Objectives-Stages-and-Items#npcs-in-objectives-stages-notes-and-clues)).
