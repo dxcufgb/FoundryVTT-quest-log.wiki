@@ -7,5 +7,5 @@ The Familiar Faces & Places guide is in [its wiki](https://github.com/dxcufgb/Fo
 ## What it adds here
 
 - **Related NPCs**: names from Familiar Faces & Places are suggested, and an NPC opens their Familiar Faces & Places page (or the actor). See [Objectives, Stages and Items](Objectives-Stages-and-Items#related-npcs).
-- **NPCs in objectives and stages**: type `@` and the start of a name to link an NPC as `@NPC[<npc id>]{Name}`. See [Objectives, Stages and Items](Objectives-Stages-and-Items#npcs-in-objectives-and-stages).
+- **NPCs in objectives, stages, notes and clues**: type `@` and the start of a name to link an NPC as `@NPC[<npc id>]{Name}`. See [Objectives, Stages and Items](Objectives-Stages-and-Items#npcs-in-objectives-stages-notes-and-clues).
 - `addNpc(id, {name, faceId, uuid, img, hidden})` in the [API](API) takes `faceId`, the id of a Familiar Faces & Places NPC.
